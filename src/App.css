@@ -13,6 +13,7 @@
   }
 }
 
+
 .App-header {
   background-color: #282c34;
   min-height: 100vh;
@@ -35,4 +36,18 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+.div{
+  padding: 30px;
+  text-align: center;
+}
+
+.bg-color-img {
+  background-color: #8d6e63;
+  background-image: url('banking_frontend\public\bgimageHomr.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }

@@ -11,3 +11,172 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.text-gold-gradient {
+  background: linear-gradient(90deg, #FFD700, #FFA500, #FFD700);
+  -webkit-background-clip: text; 
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+.btn-gold {
+  background: linear-gradient(90deg, #FFD700, #FFA500, #FFD700);
+  color: black;
+  border: none;
+  font-weight: bold;
+}
+
+.btn-gold:hover {
+  background: linear-gradient(90deg, #FFA500, #FFD700, #FFA500);
+  color: white;
+}
+
+.logo-image {
+  width: 120px;
+  height: auto;
+  border: 3px solid rgba(255, 217, 0, 0.468);
+  border-radius: 10px;
+  padding: 5px;
+  background-color: #8d6e63; 
+  box-shadow: 0 0 20px rgba(255, 217, 0, 0.941);
+}
+/* 
+.bg-color{
+  background-color: #d7ccc8;
+} */
+.entry-left{
+  background-color: #8d6e63c4;
+}
+.login{
+  background: linear-gradient(to right, #57457d49 50%, #2e2e2e 100%);
+}
+.cardStyle{
+    background-color: #6c757d;
+    color: white;
+    border-radius: 10px;
+    padding: 20px;
+    height: 100%;
+  }
+
+.navbar .dropdown-menu {
+  top: 100%; 
+  left: 0;
+  margin-top: 0;
+  border-radius: 0.5rem;
+  border: 1px solid #555;
+}
+
+.dropdown-item {
+  color: black;
+  font-weight: bold;
+}
+
+.dropdown-item:hover {
+  background-color: #360101;
+  color: white;
+}
+
+.gold{
+  color: gold !important; 
+
+}
+
+.gold .gold:hover{
+  color: red;
+}
+
+/* Contact Page */
+
+.contact-hero {
+  background: url('C:\Users\XNovaQ3\Documents\ReactBanking\banking_frontend\public\mib_logo.png') center/cover no-repeat;
+  position: relative;
+}
+.contact-hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.7);
+}
+.contact-hero > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.info-col .info-item {
+  display: flex;
+  align-items: flex-start;
+}
+.info-col .info-icon {
+  font-size: 2rem;
+  background: white;
+  color: #007bff;
+  border-radius: 50%;
+  padding: 0.5rem;
+  margin-right: 1rem;
+  flex-shrink: 0;
+}
+.info-col h5 {
+  color: #00cfe8;
+  margin-bottom: 0.25rem;
+}
+
+.send-btn {
+  background: #00cfe8;
+  border: none;
+  padding: 0.75rem;
+}
+.send-btn:hover {
+  background: #00b8cc;
+}
+
+
+/* CustomerDetails.jsx */
+.text-gold {
+  color: gold;
+}
+
+.card-title-icon {
+  font-size: 1.5rem;
+  margin-right: 0.5rem;
+}
+
+
+.homepage-background {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+              url('C:\Users\XNovaQ3\Documents\ReactBanking\banking_frontend\public\bgimageHomr.jpg') no-repeat center center/cover;
+  min-height: 100vh;
+  width: 100%;
+  color: white;
+}
+
+.bg-color {
+  background-color: #d7ccc8;
+  min-height: 100vh;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.card-style {
+  background-color: #f9f9f9;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  padding: 30px;
+}
+
+.section-title {
+  font-weight: 600;
+  color: #6c757d;
+}
+
+.section-value {
+  font-weight: 600;
+  color: #212529;
+}
+
+.status-success {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.status-failure {
+  color: #dc3545;
+  font-weight: bold;
+}
